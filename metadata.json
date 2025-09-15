@@ -1,0 +1,5 @@
+{
+  "name": "TTS Engine Showcase",
+  "description": "A modern web application to experiment with and compare various Text-to-Speech (TTS) engines, featuring a clean, glassmorphism design and a side-by-side comparison mode.",
+  "requestFramePermissions": []
+}
